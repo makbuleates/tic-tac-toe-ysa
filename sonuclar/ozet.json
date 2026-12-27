@@ -1,0 +1,445 @@
+{
+  "egitim_test": {
+    "ad": "Eğitim verisini test olarak kullanma",
+    "params": {
+      "gizli": [
+        10
+      ],
+      "aktivasyon": "logistic",
+      "ogrenme_orani": 0.1,
+      "momentum": 0.9,
+      "epoch": 200
+    },
+    "topoloji": "9-10-1",
+    "agirlik": 111,
+    "gercek_epoch": 197,
+    "ortalama": 1.0,
+    "std": 0.0,
+    "parca_basarilari": [
+      1.0
+    ],
+    "cm": [
+      [
+        332,
+        0
+      ],
+      [
+        0,
+        626
+      ]
+    ],
+    "metrikler": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ilk5": [
+      {
+        "gizli": "9-10-1",
+        "aktivasyon": "logistic",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 1.0,
+        "std": 0.0,
+        "agirlik": 111
+      },
+      {
+        "gizli": "9-10-1",
+        "aktivasyon": "tanh",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 200,
+        "ortalama": 1.0,
+        "std": 0.0,
+        "agirlik": 111
+      },
+      {
+        "gizli": "9-10-1",
+        "aktivasyon": "tanh",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 1.0,
+        "std": 0.0,
+        "agirlik": 111
+      },
+      {
+        "gizli": "9-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.01,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 1.0,
+        "std": 0.0,
+        "agirlik": 111
+      },
+      {
+        "gizli": "9-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 200,
+        "ortalama": 1.0,
+        "std": 0.0,
+        "agirlik": 111
+      }
+    ],
+    "topoloji_etkisi": {
+      "9-5-1": 0.9979123173277662,
+      "9-10-1": 1.0,
+      "9-15-1": 1.0,
+      "9-20-1": 1.0,
+      "9-10-5-1": 1.0,
+      "9-20-10-1": 1.0
+    },
+    "aktivasyon_etkisi": {
+      "logistic": 1.0,
+      "relu": 1.0,
+      "tanh": 1.0
+    },
+    "lr_etkisi": {
+      "0.001": 1.0,
+      "0.01": 1.0,
+      "0.1": 1.0
+    }
+  },
+  "cv5": {
+    "ad": "5-fold cross validation",
+    "params": {
+      "gizli": [
+        20
+      ],
+      "aktivasyon": "relu",
+      "ogrenme_orani": 0.1,
+      "momentum": 0.9,
+      "epoch": 200
+    },
+    "topoloji": "9-20-1",
+    "agirlik": 221,
+    "gercek_epoch": 49,
+    "ortalama": 0.990603184991274,
+    "std": 0.006087071558566456,
+    "parca_basarilari": [
+      1.0,
+      0.9895833333333334,
+      0.984375,
+      0.9842931937172775,
+      0.9947643979057592
+    ],
+    "cm": [
+      [
+        323,
+        9
+      ],
+      [
+        0,
+        626
+      ]
+    ],
+    "metrikler": {
+      "accuracy": 0.9906054279749478,
+      "precision": 0.9858267716535433,
+      "recall": 1.0,
+      "f1": 0.992862807295797
+    },
+    "ilk5": [
+      {
+        "gizli": "9-20-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.990603184991274,
+        "std": 0.006087071558566456,
+        "agirlik": 221
+      },
+      {
+        "gizli": "9-20-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 500,
+        "ortalama": 0.990603184991274,
+        "std": 0.006087071558566456,
+        "agirlik": 221
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.9895615183246074,
+        "std": 0.006596772611734434,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 500,
+        "ortalama": 0.9895615183246074,
+        "std": 0.006596772611734434,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-10-5-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.01,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.9885143979057591,
+        "std": 0.0039122604458101925,
+        "agirlik": 161
+      }
+    ],
+    "topoloji_etkisi": {
+      "9-5-1": 0.9853839441535778,
+      "9-10-1": 0.9885143979057591,
+      "9-15-1": 0.9885034904013962,
+      "9-20-1": 0.990603184991274,
+      "9-10-5-1": 0.9885143979057591,
+      "9-20-10-1": 0.9895615183246074
+    },
+    "aktivasyon_etkisi": {
+      "logistic": 0.9864256108202444,
+      "relu": 0.990603184991274,
+      "tanh": 0.9853784904013961
+    },
+    "lr_etkisi": {
+      "0.001": 0.9874727312390925,
+      "0.01": 0.9885143979057591,
+      "0.1": 0.990603184991274
+    }
+  },
+  "cv10": {
+    "ad": "10-fold cross validation",
+    "params": {
+      "gizli": [
+        20,
+        10
+      ],
+      "aktivasyon": "relu",
+      "ogrenme_orani": 0.1,
+      "momentum": 0.9,
+      "epoch": 200
+    },
+    "topoloji": "9-20-10-1",
+    "agirlik": 421,
+    "gercek_epoch": 27,
+    "ortalama": 0.9926864035087719,
+    "std": 0.009406853140311361,
+    "parca_basarilari": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9791666666666666,
+      0.9791666666666666,
+      0.9895833333333334,
+      1.0,
+      0.9789473684210527
+    ],
+    "cm": [
+      [
+        325,
+        7
+      ],
+      [
+        0,
+        626
+      ]
+    ],
+    "metrikler": {
+      "accuracy": 0.9926931106471816,
+      "precision": 0.9889415481832543,
+      "recall": 1.0,
+      "f1": 0.9944400317712471
+    },
+    "ilk5": [
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.9926864035087719,
+        "std": 0.009406853140311361,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 500,
+        "ortalama": 0.9926864035087719,
+        "std": 0.009406853140311361,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.9916557017543861,
+        "std": 0.00779811888131387,
+        "agirlik": 221
+      },
+      {
+        "gizli": "9-20-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.9,
+        "epoch": 500,
+        "ortalama": 0.9916557017543861,
+        "std": 0.00779811888131387,
+        "agirlik": 221
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 200,
+        "ortalama": 0.9916557017543861,
+        "std": 0.01020849821790069,
+        "agirlik": 421
+      }
+    ],
+    "topoloji_etkisi": {
+      "9-5-1": 0.9895614035087721,
+      "9-10-1": 0.9885307017543858,
+      "9-15-1": 0.9895723684210527,
+      "9-20-1": 0.9916557017543861,
+      "9-10-5-1": 0.9885087719298244,
+      "9-20-10-1": 0.9926864035087719
+    },
+    "aktivasyon_etkisi": {
+      "logistic": 0.9874671052631578,
+      "relu": 0.9926864035087719,
+      "tanh": 0.9874671052631578
+    },
+    "lr_etkisi": {
+      "0.001": 0.9895614035087721,
+      "0.01": 0.9906030701754387,
+      "0.1": 0.9926864035087719
+    }
+  },
+  "split80": {
+    "ad": "%80-%20 ayırma (5 farklı rastgele ayırma)",
+    "params": {
+      "gizli": [
+        20,
+        10
+      ],
+      "aktivasyon": "relu",
+      "ogrenme_orani": 0.1,
+      "momentum": 0.5,
+      "epoch": 200
+    },
+    "topoloji": "9-20-10-1",
+    "agirlik": 421,
+    "gercek_epoch": 54,
+    "ortalama": 0.9958333333333332,
+    "std": 0.0038975597778895146,
+    "parca_basarilari": [
+      0.9895833333333334,
+      1.0,
+      0.9947916666666666,
+      0.9947916666666666,
+      1.0
+    ],
+    "cm": [
+      [
+        331,
+        4
+      ],
+      [
+        0,
+        625
+      ]
+    ],
+    "metrikler": {
+      "accuracy": 0.9958333333333333,
+      "precision": 0.9936406995230525,
+      "recall": 1.0,
+      "f1": 0.9968102073365231
+    },
+    "ilk5": [
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 200,
+        "ortalama": 0.9958333333333332,
+        "std": 0.0038975597778895146,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 500,
+        "ortalama": 0.9958333333333332,
+        "std": 0.0038975597778895146,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.01,
+        "momentum": 0.9,
+        "epoch": 200,
+        "ortalama": 0.9947916666666667,
+        "std": 0.0046584749531245456,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-10-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.01,
+        "momentum": 0.9,
+        "epoch": 500,
+        "ortalama": 0.9947916666666667,
+        "std": 0.0046584749531245456,
+        "agirlik": 421
+      },
+      {
+        "gizli": "9-20-1",
+        "aktivasyon": "relu",
+        "ogrenme_orani": 0.1,
+        "momentum": 0.5,
+        "epoch": 200,
+        "ortalama": 0.99375,
+        "std": 0.005103103630798283,
+        "agirlik": 221
+      }
+    ],
+    "topoloji_etkisi": {
+      "9-5-1": 0.9875,
+      "9-10-1": 0.9927083333333332,
+      "9-15-1": 0.9927083333333332,
+      "9-20-1": 0.99375,
+      "9-10-5-1": 0.9916666666666666,
+      "9-20-10-1": 0.9958333333333332
+    },
+    "aktivasyon_etkisi": {
+      "logistic": 0.9895833333333334,
+      "relu": 0.9958333333333332,
+      "tanh": 0.9895833333333334
+    },
+    "lr_etkisi": {
+      "0.001": 0.9916666666666668,
+      "0.01": 0.9947916666666667,
+      "0.1": 0.9958333333333332
+    }
+  }
+}
